@@ -12,7 +12,7 @@ options:
     generator_class_name: PythonQtGuiGenerator
     generator_module: gnuradio.grc.workflows.python_qt_gui
     hier_block_src_path: '.:'
-    id: ofdm_rx_pluto_betaver
+    id: ofdm_rx_pluto_definitive
     max_nouts: '0'
     output_language: python
     qt_qss_theme: ''

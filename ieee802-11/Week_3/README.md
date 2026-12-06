@@ -1,6 +1,6 @@
 # Week 3: OFDM link between two ADALM-PLUTOs
 
-One computer runs the transmitter (`ofdm_tx_pluto.grc`), the other runs the receiver (`ofdm_rx_pluto_betaver.grc`). Both use the same OFDM settings:
+One computer runs the transmitter (`ofdm_tx_pluto.grc`), the other runs the receiver (`ofdm_rx_pluto_definitive.grc`). Both use the same OFDM settings:
 
 - 868 MHz carrier, 1 MS/s
 - 64-point FFT with a 16-sample cyclic prefix
@@ -38,7 +38,7 @@ One computer runs the transmitter (`ofdm_tx_pluto.grc`), the other runs the rece
 | **Function Probe + Label** | Polls the monitor and shows the "Status" line. |
 | **`tx_capture`** (File Sink, disabled) | Optional recording of the transmitted samples. |
 
-## RX flowgraph (`ofdm_rx_pluto_betaver.grc`)
+## RX flowgraph (`ofdm_rx_pluto_definitive.grc`)
 
 **Radio input and displays**
 
